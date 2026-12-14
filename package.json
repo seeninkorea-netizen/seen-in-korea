@@ -14,21 +14,21 @@
     "draft:push": "node scripts/push-draft.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "latest",
-    "@astrojs/react": "latest",
-    "@portabletext/react": "latest",
-    "@sanity/astro": "latest",
-    "@sanity/client": "latest",
-    "astro": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "sanity": "latest",
-    "styled-components": "latest"
+    "@astrojs/cloudflare": "14.4.9",
+    "@astrojs/react": "7.1.9",
+    "@portabletext/react": "8.0.1",
+    "@sanity/astro": "4.1.1",
+    "@sanity/client": "8.17.0",
+    "astro": "7.4.13",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanity": "6.25.0",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
-    "@astrojs/check": "latest",
-    "typescript": "latest",
-    "wrangler": "latest"
+    "@astrojs/check": "0.9.12",
+    "typescript": "7.0.2",
+    "wrangler": "4.168.0"
   },
   "overrides": {
     "@volar/typescript": "2.4.28"
