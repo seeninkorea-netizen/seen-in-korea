@@ -1,0 +1,1521 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const email = 'seeninkorea@gmail.com';
+
+const inquiry =
+  'mailto:' + email +
+  '?subject=' + encodeURIComponent('Korea Marketing Partnership Inquiry') +
+  '&body=' + encodeURIComponent(
+    'Hello SEEN IN KOREA,\n\nBrand / company:\nWebsite:\nProduct category:\nCurrent availability in Korea:\nMarketing objectives:\nPreferred launch date:\n\nThank you.'
+  );
+
+const platforms = [
+  {
+    name: 'Dinner Queen',
+    metric: '330K',
+    label: 'Monthly site visitors',
+    source: 'https://dinnerqueen.net/ads',
+    note: 'Provider advertiser page; reporting period unspecified.'
+  },
+  {
+    name: 'Gangnam Review',
+    metric: '600K+',
+    label: 'Reviewer network',
+    source: 'https://rank.gnmz.co.kr/',
+    note: 'Provider-reported network size.'
+  },
+  {
+    name: 'ReviewNote',
+    metric: '90K+',
+    label: 'Monthly active influencers',
+    source: 'https://www.reviewnote.kr/?bo_table=cafereview&wr_id=3',
+    note: 'Provider internal data, September 2026.'
+  },
+];
+
+const services = [
+  {
+    n: '01',
+    title: 'Korean product localization',
+    text: 'Adapt product descriptions, benefits and positioning to Korean language, consumer expectations and shopping habits.'
+  },
+  {
+    n: '02',
+    title: 'Localized promotional materials',
+    text: 'Adapt campaign headlines, Korean search keywords, creator briefs, product instructions and promotional messages while preserving approved brand claims.'
+  },
+  {
+    n: '03',
+    title: 'Creator & product experience campaigns',
+    text: 'Coordinate eligible product sampling and honest review campaigns through suitable Korean creator platforms, with scope agreed before launch.'
+  },
+  {
+    n: '04',
+    title: 'Monthly reporting in English',
+    text: 'Receive one monthly report covering campaign activity, published links, available performance metrics, consumer feedback and next steps.'
+  },
+];
+
+const included = [
+  '12 months of coordinated local marketing',
+  'Unlimited eligible campaign launches, subject to confirmed supplier terms',
+  'Korean product and promotional material localization within agreed scope',
+  'Creator recruitment and campaign coordination',
+  '12 monthly English performance reports',
+  'One English-speaking point of contact'
+];
+
+const faqs = [
+  {
+    q: 'What does unlimited mean?',
+    a: 'The proposed plan has no fixed launch count for eligible campaigns under confirmed supplier terms. Channel eligibility, scheduling, concurrent capacity, brand and product scope must be agreed in writing before contracting. It does not mean unlimited creators, translation or paid media.'
+  },
+  {
+    q: 'Are views, rankings or sales guaranteed?',
+    a: 'No. Verified results means reporting supported by available data. Creator participation, published content, search rankings, unique reach and sales are not guaranteed.'
+  },
+  {
+    q: 'What does localization include?',
+    a: 'Agreed product descriptions, promotional messages, creator instructions and campaign keywords are adapted to Korean audiences. Physical product changes, packaging redesign, regulatory review, product certification and extensive additional translation are outside the base scope.'
+  },
+  {
+    q: 'Are samples and shipping included?',
+    a: 'No. Samples, delivery and returns, separately commissioned creator fees, paid media and work outside the agreed scope are separate. Taxes and contract details will be confirmed before signing.'
+  },
+  {
+    q: 'Can you work with products not yet sold in Korea?',
+    a: 'We can discuss readiness. Product availability, applicable compliance requirements and delivery arrangements must be established before a campaign launches.'
+  },
+  {
+    q: 'Does marketing guarantee editorial coverage?',
+    a: 'No. Commercial campaigns are separate from independent editorial coverage. Sponsored and affiliate content must be disclosed, and creators are not required to give positive reviews.'
+  },
+];
+---
+
+<BaseLayout
+  title="Korea Marketing & Localization | SEEN IN KOREA"
+  description="A proposed annual Korea marketing partnership for international brands: Korean product localization, recurring creator campaigns and monthly English performance reports."
+  canonical="https://seeninkorea.com/business"
+>
+
+<main class="biz">
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="inner hero-grid">
+
+      <div>
+
+        <p class="eyebrow light">
+          SEEN IN KOREA / FOR BUSINESS
+        </p>
+
+        <p class="status">
+          Proposed annual plan · Inquiries open
+        </p>
+
+        <h1>
+          One Contract.<br />
+          Unlimited Campaigns.<br />
+          <span>Verified Results.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Your local marketing partner in Korea.
+          We adapt your product messaging and promotional
+          materials for Korean consumers, coordinate creator
+          campaigns, and report performance in English.
+        </p>
+
+        <div class="hero-price">
+          ₩3,000,000 <small>/ year</small>
+        </div>
+
+        <p class="hero-note">
+          One annual base fee · proposed scope subject
+          to written confirmation.
+        </p>
+
+        <div class="actions">
+
+          <a class="btn primary" href={inquiry}>
+            Request a proposal →
+          </a>
+
+          <a class="btn secondary" href="#report">
+            See sample report
+          </a>
+
+        </div>
+
+        <p class="hero-note">
+          Unlimited eligible campaigns are subject to
+          confirmed platform terms. Results are measured,
+          not guaranteed.
+        </p>
+
+      </div>
+
+      <div class="visual">
+
+        <div class="visual-top">
+          KOREA MARKET PARTNERSHIP
+          <span>01 — 12</span>
+        </div>
+
+        <h2>A year of local marketing.</h2>
+
+        {[
+          'Localize|Make your message relevant.',
+          'Activate|Connect with local creators.',
+          'Measure|Understand actual results.'
+        ].map((s, i) => (
+
+          <div class="visual-step">
+
+            <b>0{i + 1}</b>
+
+            <div>
+              <strong>{s.split('|')[0]}</strong>
+              <small>{s.split('|')[1]}</small>
+            </div>
+
+          </div>
+
+        ))}
+
+        <div class="visual-foot">
+
+          <strong>12</strong>
+
+          <div>
+            Monthly reports
+            <small>English-language insights</small>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- KEY BENEFITS -->
+
+  <section class="inner strip" aria-label="Plan highlights">
+
+    {[
+      ['∞', 'Eligible campaigns*'],
+      ['12', 'Monthly reports'],
+      ['KR', 'Localized messaging'],
+      ['1', 'Annual base fee']
+    ].map(s => (
+
+      <div>
+        <strong>{s[0]}</strong>
+        <span>{s[1]}</span>
+      </div>
+
+    ))}
+
+  </section>
+
+
+  <!-- LOCALIZATION & SERVICES -->
+
+  <section class="inner section" id="localization">
+
+    <p class="eyebrow">
+      BUILT FOR THE KOREAN MARKET
+    </p>
+
+    <h2>
+      Not just translated.<br />
+      Localized for Korea.
+    </h2>
+
+    <p class="intro">
+      A great product needs a message that makes sense
+      locally. We adapt your approved brand materials for
+      Korean consumers and coordinate their use in local
+      campaigns.
+    </p>
+
+    <div class="two">
+
+      {services.map(s => (
+
+        <article class="tile">
+
+          <span class="num">{s.n}</span>
+
+          <h3>{s.title}</h3>
+
+          <p>{s.text}</p>
+
+        </article>
+
+      ))}
+
+    </div>
+
+    <p class="muted">
+      Localization refers to marketing materials and
+      messaging, not physical product modification,
+      certification or regulatory approval.
+    </p>
+
+  </section>
+
+
+  <!-- CREATOR ECOSYSTEM -->
+
+  <section class="soft" id="network">
+
+    <div class="inner section">
+
+      <p class="eyebrow">
+        KOREA'S CREATOR ECOSYSTEM
+      </p>
+
+      <h2>
+        An established market for creator-led discovery.
+      </h2>
+
+      <p class="intro">
+        Examples of local platforms and their publicly
+        reported scale. Suitable providers and channels
+        are evaluated for each brand before campaign
+        scope is agreed.
+      </p>
+
+      <div class="three">
+
+        {platforms.map(p => (
+
+          <article class="tile stat">
+
+            <h3>{p.name}</h3>
+
+            <strong>{p.metric}</strong>
+
+            <p>{p.label}</p>
+
+            <small>{p.note}</small>
+
+            <a
+              href={p.source}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Provider source ↗
+            </a>
+
+          </article>
+
+        ))}
+
+      </div>
+
+      <p class="muted">
+        Third-party self-reported figures checked
+        December 2026. Metrics differ and may overlap;
+        they are not our own network size, contracted
+        access or guaranteed reach. No formal
+        partnership is implied.
+      </p>
+
+      <div class="channels">
+
+        {[
+          'Naver Blog',
+          'Instagram',
+          'YouTube',
+          'Short-form video'
+        ].map(c => <span>{c}</span>)}
+
+      </div>
+
+      <p class="muted">
+        Channels are selected according to product
+        suitability and confirmed provider availability.
+      </p>
+
+
+      <!-- CASE STUDY -->
+
+      <div class="tile case">
+
+        <div>
+
+          <p class="eyebrow">
+            THIRD-PARTY CASE STUDY
+          </p>
+
+          <h3>
+            What creator campaigns can produce
+          </h3>
+
+          <p>
+            Dinner Queen reports 43,034 review views
+            and 4,431 campaign applicants for
+            Itaewon The Burger, a Korean restaurant.
+          </p>
+
+          <a
+            href="https://dinnerqueen.net/ads"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Provider case study ↗
+          </a>
+
+        </div>
+
+        <div>
+
+          <strong>43,034</strong>
+
+          <span>Reported review views</span>
+
+        </div>
+
+      </div>
+
+      <p class="muted">
+        Provider-reported restaurant example, not a
+        SEEN IN KOREA result or a forecast for your
+        product. Time period and campaign cost are not
+        disclosed in the cited example.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- IMPACT CALCULATOR -->
+
+  <section class="inner section" id="impact">
+
+    <p class="eyebrow">
+      ILLUSTRATIVE IMPACT
+    </p>
+
+    <h2>
+      Explore what recurring campaigns could deliver.
+    </h2>
+
+    <p class="intro">
+      Adjust assumptions to understand potential content
+      volume and gross views. These are scenarios, not
+      performance benchmarks or contracted deliverables.
+    </p>
+
+    <div class="two">
+
+      <div class="tile calculator" id="business-calc">
+
+        <label for="campaigns">
+          Campaigns per year
+          <output id="campaigns-value">12</output>
+        </label>
+
+        <input
+          id="campaigns"
+          type="range"
+          min="1"
+          max="48"
+          value="12"
+        />
+
+        <label for="creators">
+          Selected creators per campaign
+          <output id="creators-value">5</output>
+        </label>
+
+        <input
+          id="creators"
+          type="range"
+          min="1"
+          max="20"
+          value="5"
+        />
+
+        <label for="completion">
+          Content completion rate
+          <output id="completion-value">90%</output>
+        </label>
+
+        <input
+          id="completion"
+          type="range"
+          min="0"
+          max="100"
+          step="5"
+          value="90"
+        />
+
+        <label for="views">
+          Assumed views per published post
+          <output id="views-value">500</output>
+        </label>
+
+        <input
+          id="views"
+          type="range"
+          min="100"
+          max="3000"
+          step="100"
+          value="500"
+        />
+
+      </div>
+
+      <div class="tile results" aria-live="polite">
+
+        <span>Estimated published content</span>
+
+        <strong id="posts-result">54</strong>
+
+        <span>Illustrative gross content views</span>
+
+        <strong id="views-result">27,000</strong>
+
+        <span>Base fee per published item</span>
+
+        <strong id="cost-result">₩55,556</strong>
+
+      </div>
+
+    </div>
+
+    <p class="muted">
+      Gross views may include repeat viewers.
+      Actual completion, views and costs vary.
+      Samples, logistics, paid creator fees and
+      agreed extras are excluded. The calculator
+      does not imply all volumes are available
+      at the base fee.
+    </p>
+
+  </section>
+
+
+  <!-- MONTHLY REPORT -->
+
+  <section class="soft" id="report">
+
+    <div class="inner section">
+
+      <p class="eyebrow">
+        MONTHLY PERFORMANCE REPORTING
+      </p>
+
+      <h2>
+        Know what happened.<br />
+        Know what to do next.
+      </h2>
+
+      <p class="intro">
+        One English report every month, including
+        months with no campaign activity. Available
+        metrics are identified with their sources;
+        unavailable data is marked as such.
+      </p>
+
+      <div class="two">
+
+        <div class="tile report">
+
+          <div class="report-head">
+
+            <div>
+
+              <b>SEEN IN KOREA</b>
+
+              <small>
+                MONTHLY PERFORMANCE REPORT
+              </small>
+
+            </div>
+
+            <span>FICTIONAL SAMPLE</span>
+
+          </div>
+
+          <p class="muted">
+            Example reporting period · Month 1
+          </p>
+
+          <div class="report-metrics">
+
+            {[
+              ['2', 'Campaigns'],
+              ['9', 'Published posts'],
+              ['86', 'Applications'],
+              ['4,500', 'Example views']
+            ].map(m => (
+
+              <div>
+
+                <strong>{m[0]}</strong>
+
+                <span>{m[1]}</span>
+
+              </div>
+
+            ))}
+
+          </div>
+
+          <h3>Content views by channel</h3>
+
+          <div class="bar-label">
+
+            <span>Naver Blog</span>
+
+            <b>3,200</b>
+
+          </div>
+
+          <div class="bar">
+            <i style="width:71.1%"></i>
+          </div>
+
+          <div class="bar-label">
+
+            <span>Instagram</span>
+
+            <b>1,300</b>
+
+          </div>
+
+          <div class="bar">
+            <i style="width:28.9%"></i>
+          </div>
+
+          <p class="muted">
+            Illustrative figures only.
+            Not actual customer results.
+          </p>
+
+        </div>
+
+        <div class="tile">
+
+          <h3>
+            What your report covers
+          </h3>
+
+          <ul class="report-list">
+
+            <li>
+              Campaign progress, applications
+              and selected creators
+            </li>
+
+            <li>
+              Published content and review links
+            </li>
+
+            <li>
+              Available views, engagement
+              and search visibility
+            </li>
+
+            <li>
+              Consumer feedback and
+              localization opportunities
+            </li>
+
+            <li>
+              Trackable sales, where permitted
+              and available
+            </li>
+
+            <li>
+              Year-to-date totals and next
+              month's recommendations
+            </li>
+
+          </ul>
+
+          <p>
+            Verified results means reporting supported
+            by available data, not guaranteed business
+            outcomes.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ANNUAL PRICING -->
+
+  <section class="inner section" id="pricing">
+
+    <div class="pricing">
+
+      <div>
+
+        <p class="eyebrow light">
+          ONE ANNUAL PARTNERSHIP
+        </p>
+
+        <h2>
+          One fixed base fee.
+        </h2>
+
+        <strong class="plan-price">
+          ₩3,000,000
+        </strong>
+
+        <p>
+          Per year · ₩250,000 monthly equivalent
+          · billed annually
+        </p>
+
+        <a class="btn primary" href={inquiry}>
+          Discuss your brand →
+        </a>
+
+        <p class="hero-note">
+          Proposed plan. No payment requested until
+          scope and supplier eligibility are confirmed.
+        </p>
+
+      </div>
+
+      <div>
+
+        <ul>
+
+          {included.map(item => (
+            <li>{item}</li>
+          ))}
+
+        </ul>
+
+        <p class="hero-note">
+          One contracted brand. Samples, shipping,
+          paid creators, paid media and additional
+          work are excluded. Taxes and final terms
+          are agreed before signing. Affiliate
+          arrangements may be negotiated separately.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROCESS -->
+
+  <section class="inner section compact" id="process">
+
+    <p class="eyebrow">
+      HOW IT WORKS
+    </p>
+
+    <h2>
+      From your first briefing to monthly insights.
+    </h2>
+
+    <div class="steps">
+
+      {[
+        'Brand briefing',
+        'Scope & agreement',
+        'Korean localization',
+        'Creator campaigns',
+        'Monthly reporting'
+      ].map((s, i) => (
+
+        <div>
+
+          <strong>
+            {String(i + 1).padStart(2, '0')}
+          </strong>
+
+          <span>{s}</span>
+
+        </div>
+
+      ))}
+
+    </div>
+
+  </section>
+
+
+  <!-- FAQ -->
+
+  <section class="inner section compact" id="faq">
+
+    <p class="eyebrow">
+      COMMON QUESTIONS
+    </p>
+
+    <h2>
+      Clear terms. No hidden promises.
+    </h2>
+
+    {faqs.map(f => (
+
+      <details>
+
+        <summary>{f.q}</summary>
+
+        <p>{f.a}</p>
+
+      </details>
+
+    ))}
+
+  </section>
+
+
+  <!-- CONTACT -->
+
+  <section class="closing">
+
+    <div class="inner section">
+
+      <p class="eyebrow light">
+        LET'S TALK
+      </p>
+
+      <h2>
+        Ready to explore the Korean market?
+      </h2>
+
+      <p>
+        Tell us about your brand, products
+        and marketing goals.
+      </p>
+
+      <a class="btn primary" href={inquiry}>
+        Request a proposal →
+      </a>
+
+      <p>
+
+        <a href={'mailto:' + email}>
+          {email}
+        </a>
+
+      </p>
+
+      <small>
+        Commercial services are separate from
+        independent editorial coverage.
+      </small>
+
+    </div>
+
+  </section>
+
+</main>
+
+</BaseLayout>
+
+
+<!-- CALCULATOR SCRIPT -->
+
+<script>
+
+  const calc = document.getElementById('business-calc');
+
+  if (calc) {
+
+    const read = (id: string) =>
+      Number(
+        (document.getElementById(id) as HTMLInputElement).value
+      );
+
+    const write = (id: string, value: string) => {
+
+      const el = document.getElementById(id);
+
+      if (el) el.textContent = value;
+
+    };
+
+    const fmt = (n: number) =>
+      n.toLocaleString('en-US');
+
+    const update = () => {
+
+      const c = read('campaigns');
+      const k = read('creators');
+      const r = read('completion');
+      const v = read('views');
+
+      const posts = Math.round(c * k * r / 100);
+
+      write('campaigns-value', fmt(c));
+
+      write('creators-value', fmt(k));
+
+      write('completion-value', r + '%');
+
+      write('views-value', fmt(v));
+
+      write('posts-result', fmt(posts));
+
+      write('views-result', fmt(posts * v));
+
+      write(
+        'cost-result',
+        posts
+          ? '₩' + fmt(Math.round(3000000 / posts))
+          : '—'
+      );
+
+    };
+
+    calc.addEventListener('input', update);
+
+    update();
+
+  }
+
+</script>
+
+
+<!-- PAGE DESIGN -->
+
+<style>
+
+  .biz {
+    --ink: #142037;
+    --accent-biz: #5548c8;
+    --sub: #526076;
+    color: var(--ink);
+    background: #fff;
+    font-family: inherit;
+    line-height: 1.6;
+  }
+
+  .biz * {
+    box-sizing: border-box;
+  }
+
+  .inner {
+    width: min(1120px, calc(100% - 48px));
+    margin-inline: auto;
+  }
+
+  .section {
+    padding-block: 72px;
+  }
+
+  .compact {
+    padding-top: 20px;
+  }
+
+  .hero {
+    background:
+      radial-gradient(
+        ellipse at 85% 15%,
+        #3b3d78 0,
+        transparent 55%
+      ),
+      linear-gradient(
+        130deg,
+        #10192c,
+        #202d49
+      );
+    color: #fff;
+    padding-block: 76px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    gap: 48px;
+    align-items: center;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .14em;
+    color: var(--accent-biz);
+    margin: 0 0 14px;
+  }
+
+  .light {
+    color: #c4bcff;
+  }
+
+  .status {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid #9996c4;
+    border-radius: 30px;
+    font-size: 12px;
+    margin: 0 0 14px;
+    color: #e7e5ff;
+  }
+
+  .biz h1 {
+    font-size: clamp(34px, 5.1vw, 65px);
+    line-height: 1.07;
+    letter-spacing: -.045em;
+    color: #fff;
+    margin: 0 0 22px;
+  }
+
+  .biz h1 span {
+    color: #c2baff;
+  }
+
+  .biz h2 {
+    font-size: clamp(27px, 3.8vw, 43px);
+    line-height: 1.13;
+    letter-spacing: -.035em;
+    margin: 0 0 18px;
+    color: inherit;
+  }
+
+  .biz h3 {
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 10px 0;
+    color: inherit;
+  }
+
+  .hero-copy {
+    color: #e2e6f1;
+    font-size: 18px;
+    max-width: 620px;
+  }
+
+  .hero-price {
+    font-size: clamp(29px, 4vw, 43px);
+    font-weight: 800;
+    margin-top: 24px;
+    letter-spacing: -.035em;
+  }
+
+  .hero-price small {
+    font-size: 17px;
+    font-weight: 400;
+    color: #d9dceb;
+    letter-spacing: 0;
+  }
+
+  .hero-note {
+    color: #cbd2e2;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 24px 0 12px;
+  }
+
+  .btn {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.4;
+  }
+
+  .primary {
+    background: white;
+    color: #202345;
+    border: 1px solid white;
+  }
+
+  .secondary {
+    border: 1px solid #aab0cc;
+    color: white;
+  }
+
+  .btn:hover {
+    opacity: .88;
+  }
+
+  .btn:focus-visible,
+  .biz a:focus-visible,
+  .biz summary:focus-visible {
+    outline: 3px solid #8e81ff;
+    outline-offset: 4px;
+  }
+
+  .visual {
+    background: #ffffff0c;
+    border: 1px solid #ffffff32;
+    border-radius: 18px;
+    padding: 26px;
+  }
+
+  .visual-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: .08em;
+    color: #d1ccff;
+  }
+
+  .visual h2 {
+    font-size: 24px;
+    margin: 20px 0;
+  }
+
+  .visual-step {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    border: 1px solid #ffffff26;
+    background: #ffffff0b;
+    padding: 13px;
+    border-radius: 9px;
+    margin: 12px 0;
+  }
+
+  .visual-step b {
+    color: #c4bcff;
+    font-size: 25px;
+  }
+
+  .visual small {
+    display: block;
+    color: #cbd2e2;
+    font-size: 12px;
+  }
+
+  .visual-foot {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-top: 1px solid #ffffff26;
+    padding-top: 19px;
+    margin-top: 22px;
+  }
+
+  .visual-foot strong {
+    font-size: 45px;
+    line-height: 1;
+    color: #c4bcff;
+  }
+
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid #e2e6ef;
+    padding-block: 26px;
+    text-align: center;
+  }
+
+  .strip div {
+    display: grid;
+    gap: 4px;
+    border-right: 1px solid #e2e6ef;
+  }
+
+  .strip div:last-child {
+    border: 0;
+  }
+
+  .strip strong {
+    color: var(--accent-biz);
+    font-size: 30px;
+    line-height: 1.15;
+  }
+
+  .strip span {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .intro {
+    color: var(--sub);
+    font-size: 17px;
+    max-width: 760px;
+    margin: 0 0 28px;
+  }
+
+  .two,
+  .three {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tile {
+    border: 1px solid #dfe4ee;
+    background: #fff;
+    padding: 24px;
+    border-radius: 13px;
+    min-width: 0;
+  }
+
+  .tile p {
+    color: var(--sub);
+    margin: 8px 0;
+  }
+
+  .num {
+    color: var(--accent-biz);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: .1em;
+  }
+
+  .soft {
+    background: #f5f6fa;
+  }
+
+  .stat strong,
+  .case strong {
+    color: var(--accent-biz);
+    font-size: 40px;
+    line-height: 1.2;
+    display: block;
+    margin-block: 15px 4px;
+    letter-spacing: -.04em;
+  }
+
+  .stat small {
+    display: block;
+    color: var(--sub);
+    margin: 12px 0;
+  }
+
+  .stat a,
+  .case a {
+    font-size: 13px;
+    color: #4638b0;
+    text-decoration: underline;
+  }
+
+  .muted {
+    font-size: 13px;
+    color: var(--sub);
+    margin: 18px 0;
+  }
+
+  .channels {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+  }
+
+  .channels span {
+    background: #fff;
+    border: 1px solid #dfe4ee;
+    border-radius: 30px;
+    padding: 7px 16px;
+    font-weight: 650;
+    font-size: 14px;
+  }
+
+  .case {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: 1.4fr .6fr;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .case .eyebrow {
+    color: var(--accent-biz);
+  }
+
+  .case span {
+    font-size: 13px;
+    color: var(--sub);
+  }
+
+  .calculator label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-weight: 650;
+    font-size: 14px;
+    margin: 12px 0 4px;
+  }
+
+  .calculator output {
+    color: var(--accent-biz);
+    font-weight: 800;
+  }
+
+  .calculator input {
+    width: 100%;
+    accent-color: var(--accent-biz);
+    margin: 8px 0 18px;
+  }
+
+  .results {
+    background: #202b47;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .results span {
+    color: #d1d7e6;
+    font-size: 13px;
+  }
+
+  .results strong {
+    font-size: 35px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .report-head {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #dfe4ee;
+    padding-bottom: 15px;
+  }
+
+  .report-head small {
+    display: block;
+    font-size: 10px;
+  }
+
+  .report-head span {
+    font-size: 10px;
+    color: #4638b0;
+    background: #efedff;
+    padding: 5px 8px;
+    border-radius: 4px;
+  }
+
+  .report-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .report-metrics div {
+    background: #f5f6fa;
+    border-radius: 7px;
+    padding: 12px;
+  }
+
+  .report-metrics strong,
+  .report-metrics span {
+    display: block;
+  }
+
+  .report-metrics strong {
+    font-size: 25px;
+  }
+
+  .report-metrics span {
+    color: var(--sub);
+    font-size: 12px;
+  }
+
+  .bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+
+  .bar {
+    height: 8px;
+    border-radius: 6px;
+    background: #e9e9f3;
+    overflow: hidden;
+  }
+
+  .bar i {
+    display: block;
+    height: 100%;
+    background: var(--accent-biz);
+    border-radius: 6px;
+  }
+
+  .report-list {
+    margin: 16px 0;
+    padding-left: 20px;
+  }
+
+  .report-list li {
+    margin-bottom: 12px;
+  }
+
+  .pricing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    background: #18253e;
+    color: #fff;
+    padding: clamp(25px, 5vw, 50px);
+    border-radius: 17px;
+  }
+
+  .plan-price {
+    font-size: clamp(30px, 4.5vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -.04em;
+  }
+
+  .pricing ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .pricing li {
+    position: relative;
+    padding-left: 25px;
+    margin: 0 0 14px;
+  }
+
+  .pricing li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #c4bcff;
+    font-weight: 800;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .steps div {
+    border-top: 2px solid #dcd7ff;
+    padding: 15px 5px;
+    display: grid;
+    gap: 10px;
+  }
+
+  .steps strong {
+    color: var(--accent-biz);
+    font-size: 23px;
+  }
+
+  .steps span {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .biz details {
+    border-bottom: 1px solid #dfe4ee;
+    padding: 16px 0;
+  }
+
+  .biz summary {
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  .biz details p {
+    max-width: 820px;
+    color: var(--sub);
+    margin: 10px 0 0;
+  }
+
+  .closing {
+    background: #18253e;
+    color: #fff;
+    text-align: center;
+  }
+
+  .closing p {
+    color: #e0e5f0;
+  }
+
+  .closing p a {
+    color: #e0e5f0;
+    text-decoration: underline;
+  }
+
+  .closing small {
+    color: #cbd2e2;
+  }
+
+
+  /* MOBILE RESPONSIVE */
+
+  @media (max-width: 780px) {
+
+    .inner {
+      width: calc(100% - 32px);
+    }
+
+    .hero,
+    .section {
+      padding-block: 48px;
+    }
+
+    .compact {
+      padding-top: 12px;
+    }
+
+    .hero-grid,
+    .two,
+    .three,
+    .pricing,
+    .case {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .strip {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px 0;
+    }
+
+    .strip div:nth-child(2) {
+      border: 0;
+    }
+
+    .steps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .visual {
+      padding: 20px;
+    }
+
+  }
+
+</style>
