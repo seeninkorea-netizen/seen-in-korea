@@ -11,30 +11,6 @@ const inquiry =
     'Hello SEEN IN KOREA,\n\nBrand / company:\nWebsite:\nProduct category:\nCurrent availability in Korea:\nMarketing objectives:\nPreferred launch date:\n\nThank you.'
   );
 
-const platforms = [
-  {
-    name: 'Dinner Queen',
-    metric: '330K',
-    label: 'Monthly site visitors',
-    source: 'https://dinnerqueen.net/ads',
-    note: 'Provider advertiser page; reporting period unspecified.'
-  },
-  {
-    name: 'Gangnam Review',
-    metric: '600K+',
-    label: 'Reviewer network',
-    source: 'https://rank.gnmz.co.kr/',
-    note: 'Provider-reported network size.'
-  },
-  {
-    name: 'ReviewNote',
-    metric: '90K+',
-    label: 'Monthly active influencers',
-    source: 'https://www.reviewnote.kr/?bo_table=cafereview&wr_id=3',
-    note: 'Provider internal data, September 2026.'
-  },
-];
-
 const services = [
   {
     n: '01',
@@ -106,7 +82,6 @@ const faqs = [
   <!-- HERO SECTION -->
 
   <section class="hero">
-
     <div class="inner hero-grid">
 
       <div>
@@ -203,7 +178,6 @@ const faqs = [
       </div>
 
     </div>
-
   </section>
 
 
@@ -286,51 +260,119 @@ const faqs = [
       </p>
 
       <h2>
-        An established market for creator-led discovery.
+        A powerful creator ecosystem.<br />
+        One local marketing partner.
       </h2>
 
       <p class="intro">
-        Examples of local platforms and their publicly
-        reported scale. Suitable providers and channels
-        are evaluated for each brand before campaign
-        scope is agreed.
+        We coordinate localized campaigns through
+        suitable Korean creator marketing platforms,
+        connecting international brands with relevant
+        local audiences.
       </p>
 
-      <div class="three">
+      <article class="tile stat network-feature">
 
-        {platforms.map(p => (
+        <strong>
+          2.7 MILLION+
+        </strong>
 
-          <article class="tile stat">
+        <h3>
+          Combined reported creator and reviewer memberships
+        </h3>
 
-            <h3>{p.name}</h3>
+        <p>
+          Across three major creator marketing platforms.
+        </p>
 
-            <strong>{p.metric}</strong>
+        <small>
+          Combined platform-reported figures.
+          Memberships may overlap.
+        </small>
 
-            <p>{p.label}</p>
+        <div class="source-links">
 
-            <small>{p.note}</small>
+          <a
+            href="https://biz.revu.net/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source 1
+          </a>
 
-            <a
-              href={p.source}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Provider source ↗
-            </a>
+          <a
+            href="https://rank.gnmz.co.kr/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source 2
+          </a>
 
-          </article>
+          <a
+            href="https://www.reviewnote.kr/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source 3
+          </a>
 
-        ))}
+        </div>
+
+      </article>
+
+      <div class="two">
+
+        <article class="tile stat">
+
+          <strong>2.3M+</strong>
+
+          <h3>Monthly campaign applications</h3>
+
+          <p>
+            A highly active creator marketing environment.
+          </p>
+
+          <small>
+            Reported by one platform.
+            Applications may include repeat applicants.
+          </small>
+
+          <a
+            href="https://www.reviewnote.kr/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source ↗
+          </a>
+
+        </article>
+
+        <article class="tile stat">
+
+          <strong>~20K</strong>
+
+          <h3>New monthly campaign opportunities</h3>
+
+          <p>
+            Recurring opportunities for product discovery,
+            local experiences and creator-generated content.
+          </p>
+
+          <small>
+            Reported by one platform.
+          </small>
+
+          <a
+            href="https://play.google.com/store/apps/details?id=com.dinnerqueen"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Source ↗
+          </a>
+
+        </article>
 
       </div>
-
-      <p class="muted">
-        Third-party self-reported figures checked
-        December 2026. Metrics differ and may overlap;
-        they are not our own network size, contracted
-        access or guaranteed reach. No formal
-        partnership is implied.
-      </p>
 
       <div class="channels">
 
@@ -338,14 +380,19 @@ const faqs = [
           'Naver Blog',
           'Instagram',
           'YouTube',
-          'Short-form video'
+          'Short-form Video',
+          'Naver Clip'
         ].map(c => <span>{c}</span>)}
 
       </div>
 
       <p class="muted">
-        Channels are selected according to product
-        suitability and confirmed provider availability.
+        Third-party platform figures checked in December
+        2026. Memberships may overlap and do not represent
+        unique individuals, guaranteed audience reach,
+        or a proprietary SEEN IN KOREA network.
+        Platform selection and campaign availability are
+        subject to confirmed provider terms.
       </p>
 
 
@@ -360,40 +407,40 @@ const faqs = [
           </p>
 
           <h3>
-            What creator campaigns can produce
+            Reported Campaign Results
           </h3>
-
-          <p>
-            Dinner Queen reports 43,034 review views
-            and 4,431 campaign applicants for
-            Itaewon The Burger, a Korean restaurant.
-          </p>
 
           <a
             href="https://dinnerqueen.net/ads"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Provider case study ↗
+            Source ↗
           </a>
 
         </div>
 
-        <div>
+        <div class="case-metrics">
 
-          <strong>43,034</strong>
+          <div>
+            <strong>43,034</strong>
+            <span>Reported review views</span>
+          </div>
 
-          <span>Reported review views</span>
+          <div>
+            <strong>4,431</strong>
+            <span>Campaign applicants</span>
+          </div>
 
         </div>
 
       </div>
 
       <p class="muted">
-        Provider-reported restaurant example, not a
-        SEEN IN KOREA result or a forecast for your
-        product. Time period and campaign cost are not
-        disclosed in the cited example.
+        Third-party reported results. These are not
+        SEEN IN KOREA's own campaign results or
+        guaranteed outcomes. Campaign duration and
+        costs were not disclosed.
       </p>
 
     </div>
@@ -565,11 +612,8 @@ const faqs = [
             ].map(m => (
 
               <div>
-
                 <strong>{m[0]}</strong>
-
                 <span>{m[1]}</span>
-
               </div>
 
             ))}
@@ -579,11 +623,8 @@ const faqs = [
           <h3>Content views by channel</h3>
 
           <div class="bar-label">
-
             <span>Naver Blog</span>
-
             <b>3,200</b>
-
           </div>
 
           <div class="bar">
@@ -591,11 +632,8 @@ const faqs = [
           </div>
 
           <div class="bar-label">
-
             <span>Instagram</span>
-
             <b>1,300</b>
-
           </div>
 
           <div class="bar">
@@ -778,11 +816,8 @@ const faqs = [
     {faqs.map(f => (
 
       <details>
-
         <summary>{f.q}</summary>
-
         <p>{f.a}</p>
-
       </details>
 
     ))}
@@ -814,11 +849,9 @@ const faqs = [
       </a>
 
       <p>
-
         <a href={'mailto:' + email}>
           {email}
         </a>
-
       </p>
 
       <small>
@@ -849,11 +882,8 @@ const faqs = [
       );
 
     const write = (id: string, value: string) => {
-
       const el = document.getElementById(id);
-
       if (el) el.textContent = value;
-
     };
 
     const fmt = (n: number) =>
@@ -869,15 +899,10 @@ const faqs = [
       const posts = Math.round(c * k * r / 100);
 
       write('campaigns-value', fmt(c));
-
       write('creators-value', fmt(k));
-
       write('completion-value', r + '%');
-
       write('views-value', fmt(v));
-
       write('posts-result', fmt(posts));
-
       write('views-result', fmt(posts * v));
 
       write(
@@ -1163,15 +1188,10 @@ const faqs = [
     margin: 0 0 28px;
   }
 
-  .two,
-  .three {
+  .two {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
-  }
-
-  .three {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .tile {
@@ -1221,6 +1241,28 @@ const faqs = [
     text-decoration: underline;
   }
 
+  .network-feature {
+    margin-bottom: 18px;
+    padding: clamp(24px, 4vw, 42px);
+  }
+
+  .network-feature strong {
+    font-size: clamp(40px, 7vw, 76px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -.045em;
+  }
+
+  .network-feature h3 {
+    font-size: clamp(18px, 2.5vw, 26px);
+  }
+
+  .source-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
   .muted {
     font-size: 13px;
     color: var(--sub);
@@ -1246,9 +1288,9 @@ const faqs = [
   .case {
     margin-top: 28px;
     display: grid;
-    grid-template-columns: 1.4fr .6fr;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 20px;
+    gap: 24px;
   }
 
   .case .eyebrow {
@@ -1258,6 +1300,20 @@ const faqs = [
   .case span {
     font-size: 13px;
     color: var(--sub);
+  }
+
+  .case-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .case-metrics strong {
+    font-size: clamp(28px, 3.6vw, 40px);
+  }
+
+  .case-metrics span {
+    display: block;
   }
 
   .calculator label {
@@ -1492,7 +1548,6 @@ const faqs = [
 
     .hero-grid,
     .two,
-    .three,
     .pricing,
     .case {
       grid-template-columns: 1fr;
@@ -1514,6 +1569,14 @@ const faqs = [
 
     .visual {
       padding: 20px;
+    }
+
+    .network-feature {
+      padding: 24px;
+    }
+
+    .case-metrics {
+      gap: 12px;
     }
 
   }
